@@ -1,0 +1,1 @@
+Cosmic strings would have originated from symmetry breaking in the early universe under the point of view of high energy physics. 
